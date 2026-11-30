@@ -1,0 +1,31 @@
+# Secrets -- never commit real credentials
+config.h
+**/config.h
+*.env
+secrets*.h
+
+# Arduino / PlatformIO build outputs
+build/
+*.bin
+*.elf
+*.map
+*.hex
+.pio/
+.vscode/
+
+# Audio data (not distributed with this repository)
+*.wav
+*.mp3
+*.flac
+data/
+dataset/
+
+# Python / notebooks
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# OS clutter
+.DS_Store
+Thumbs.db
+desktop.ini
