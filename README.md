@@ -76,9 +76,11 @@ All libraries used (`WiFi`, `HTTPClient`, `WiFiClientSecure`, I2S driver, task w
 
 Developed during my work on acoustic bird-pest monitoring for smallholder agriculture. For the related peer-reviewed study (a different, CNN-based model), see Kazeneza et al., *PeerJ Computer Science*, 2026: https://doi.org/10.7717/peerj-cs.3925. This repository does not implement the published model.
 
-## Author
+## Authors
 
-Pacifique Niyongabire ([github.com/niyodon3564](https://github.com/niyodon3564)), with Micheline Kazeneza, who is credited in the original sketch header.
+Authors: Pacifique Niyongabire and Micheline Kazeneza.
+
+Repository maintained by Pacifique Niyongabire ([github.com/niyodon3564](https://github.com/niyodon3564)).
 
 ## License
 

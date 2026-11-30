@@ -5,7 +5,7 @@
  * Purpose : Real-time acoustic classification of 11 bird/background classes
  *           on-device (MFCC features + LightGBM, 275 trees) with SMS/WhatsApp
  *           alerts via Twilio when a pest species is detected.
- * Authors : Pacifique Niyongabire, Micheline Kazeneza
+ * Authors : Pacifique Niyongabire and Micheline Kazeneza.
  * Hardware: Seeed Studio XIAO ESP32S3 (Sense) with on-board PDM microphone
  *           (PDM CLK = GPIO42, PDM DATA = GPIO41), on-board LED on GPIO21.
  * Build   : Arduino IDE, ESP32 Arduino core 2.0.14, board "XIAO_ESP32S3",
